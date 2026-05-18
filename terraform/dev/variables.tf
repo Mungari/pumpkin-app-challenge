@@ -18,7 +18,7 @@ variable "virtual_network_cidr" {
 
 variable "dns_servers" {
   description = "dns_servers"
-  default = ["10.0.0.4", "10.0.0.5"]
+  default = []
   type = list(string)
 }
 

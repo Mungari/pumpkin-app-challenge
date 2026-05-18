@@ -1,5 +1,5 @@
-# examples/values-staging.yaml
-# helm upgrade --install django-app ./django-app-chart -f examples/values-staging.yaml
+# examples/values-dev.yaml
+# helm upgrade --install django-app ./django-app-chart -f values-dev.yaml
 
 replicaCount: 1
 
@@ -9,9 +9,9 @@ image:
 
 appConfig:
   accentColor: "#f59e0b"
-  message: "Staging — here be dragons 🐉"
+  message: "dev — here be dragons 🐉"
   appName: "ContainerApp"
-  environment: "staging"
+  environment: "dev"
   version: "1.2.0"
 
 env:

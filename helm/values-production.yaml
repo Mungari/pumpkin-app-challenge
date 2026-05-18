@@ -1,5 +1,5 @@
 # examples/values-production.yaml
-# helm upgrade --install django-app ./django-app-chart -f examples/values-production.yaml
+# helm upgrade --install django-app ./django-app-chart -f values-production.yaml
 
 replicaCount: 3
 

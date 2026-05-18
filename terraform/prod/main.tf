@@ -2,6 +2,7 @@ module "vpc" {
   source = "../modules/vpc"
   env   = var.env
   virtual_networks_subnets = var.virtual_networks_subnets
+  dns_servers = var.dns_servers
 }
 
 module "aks" {
