@@ -2,7 +2,7 @@ resource "azurerm_kubernetes_cluster" "aks" {
   name                = local.aks_name
   location            = azurerm_resource_group.aks.location
   resource_group_name = azurerm_resource_group.aks.name
-  dns_prefix          = "exampleaks1"
+  dns_prefix          = azurerm_resource_group.aks.name
   kubernetes_version = var.kubernetes_version
 
   default_node_pool {

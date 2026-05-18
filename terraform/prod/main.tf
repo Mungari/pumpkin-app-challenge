@@ -1,7 +1,6 @@
 module "vpc" {
   source = "../modules/vpc"
   env   = var.env
-  security_rules = var.security_rules
   virtual_networks_subnets = var.virtual_networks_subnets
 }
 

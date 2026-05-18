@@ -7,9 +7,6 @@ image:
   repository: ghcr.io/mungari/django-app
   tag: "multi-arch"
 
-imagePullSecrets:
-  - name: acr-pull-secret
-
 appConfig:
   accentColor: "#00c8a0"
   message: "Production — all systems go."
@@ -36,7 +33,19 @@ autoscaling:
   minReplicas: 3
   maxReplicas: 15
   targetCPUUtilizationPercentage: 65
-  targetMemoryUtilizationPercentage: 80
+  targetMemoryUtilizationPercentage: 80 
+
+podSecurityContext: {}
+  fsGroup: 2000
+  allowPrivilegeEscalation: false
+  runAsNonRoot: true
+  runAsUser: 1000
+  readOnlyRootFilesystem: true
+# -- Container-level security context
+securityContext: {}
+  runAsNonRoot: true
+  runAsUser: 1000
+  readOnlyRootFilesystem: true
 
 resources:
   requests:
